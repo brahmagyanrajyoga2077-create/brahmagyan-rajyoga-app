@@ -153,3 +153,7 @@ let im=new Image();im.onload=function(){setBg('Messenger_creation_17298213819198
 function makeClear(){document.querySelectorAll('div,section,article,li').forEach(function(e){let b=getComputedStyle(e).backgroundColor;if(b==='rgb(255, 255, 255)'||b==='rgba(255, 255, 255, 1)'){e.style.setProperty('background','rgba(255,255,255,.55)','important');e.style.setProperty('backdrop-filter','blur(3px)','important');}});}
 makeClear();let cv=0;let ivc=setInterval(function(){makeClear();cv++;if(cv>20)clearInterval(ivc);},500);
 </script>
+<script>
+function clear2(){document.querySelectorAll('div,section,article,li').forEach(function(e){let b=getComputedStyle(e).backgroundColor;let m=b.match(/[\d.]+/g);if(m&&+m[0]>240&&+m[1]>240&&+m[2]>240&&(m[3]===undefined||+m[3]>.3)){e.style.setProperty('background-color','rgba(255,255,255,.45)','important');e.style.setProperty('background-image','none','important');e.style.setProperty('backdrop-filter','blur(2px)','important');}});}
+clear2();let c2=0;let ivc2=setInterval(function(){clear2();c2++;if(c2>30)clearInterval(ivc2);},500);
+</script>
