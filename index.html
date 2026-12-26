@@ -89,6 +89,11 @@ if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)slogan
 addEventListener('appinstalled',()=>slogan('✓ Install भयो! फोनको पर्दाबाट App खोल्नुस् 🙏'));
 </script><script>
 let cc=document.getElementById('installBtn');
+function finalSlogan(){cc.innerHTML='तन, मन, धनको रूपान्तरण<br>ब्रह्मज्ञान जागरण अभियान<br>निज-आनन्दो: विजयेते 🙏';cc.onclick=null;cc.style.background='#0B5D1E';cc.style.color='#FFD700';cc.style.fontWeight='bold';}
+if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)finalSlogan();
+addEventListener('appinstalled',finalSlogan);
+</script><script>
+let cc=document.getElementById('installBtn');
 function finalSlogan(){cc.innerHTML='तन, मन, धनको रूपान्तरण<br>ब्रह्मज्ञान जागरण अभियान<br>निज-आनन्दो विजयते 🙏';cc.onclick=null;cc.style.background='#0B5D1E';cc.style.color='#FFD700';cc.style.fontWeight='bold';}
 if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)finalSlogan();
 addEventListener('appinstalled',finalSlogan);
