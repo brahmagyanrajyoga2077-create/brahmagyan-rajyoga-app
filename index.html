@@ -65,5 +65,21 @@ else{alert('माथि दायाँको तीन थोप्ला ⋮ 
 };
 if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js');}
 </script>
-</body>
+</body><script>
+let dp=null;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e;});
+let b=document.getElementById('installBtn');
+b.style.cssText='position:fixed;left:5%;width:90%;bottom:15px;z-index:9999;font-size:22px;padding:16px;background:#8B0000;color:white;border-radius:30px;';
+let inApp=/FBAN|FBAV|Messenger|Instagram/i.test(navigator.userAgent);
+if(location.search.includes('i=1'))b.textContent='📱 अब यही थिच्नुस्: Install';
+b.onclick=function(){
+if(dp){dp.prompt();}
+else if(inApp){
+b.textContent='⏳ Chrome खुल्दैछ...';
+location.href='intent://brahmagyanrajyoga2077-create.github.io/brahmagyan-rajyoga-app/?i=1#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=https%3A%2F%2Fbrahmagyanrajyoga2077-create.github.io%2Fbrahmagyan-rajyoga-app%2F%3Fi%3D1;end';
+setTimeout(()=>{b.textContent='माथि दायाँको … थिचेर Open in browser थिच्नुस्';},2500);
+}
+else{alert('माथि दायाँको ⋮ थिचेर Install app थिच्नुस्');}
+};
+</script>
 </html>
