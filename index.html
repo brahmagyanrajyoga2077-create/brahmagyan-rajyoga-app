@@ -120,4 +120,7 @@ if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)finalP
 addEventListener('appinstalled',finalPretty);
 </script><script>
 document.querySelectorAll('p,div,span,h1,h2,h3').forEach(function(el){if(el.children.length===0&&el.textContent.trim()==='✨ Bhaktapur, Nepal'||el.children.length===0&&el.textContent.trim()==='Bhaktapur, Nepal'){el.textContent='✨ Bhaktapur & Theuwatar-4, Gorkha - Nepal';el.style.fontSize='19px';}});
+</script><script>
+function fixPlace(){let w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){if(n.nodeValue.includes('Bhaktapur, Nepal')){n.nodeValue=n.nodeValue.replace('Bhaktapur, Nepal','Bhaktapur & Theuwatar-4, Gorkha - Nepal');if(n.parentElement)n.parentElement.style.fontSize='19px';}}}
+fixPlace();let t=0;let iv=setInterval(function(){fixPlace();if(++t>10)clearInterval(iv);},500);
 </script>
