@@ -126,4 +126,9 @@ fixPlace();let t=0;let iv=setInterval(function(){fixPlace();if(++t>10)clearInter
 </script><script>
 function brightBg(){document.querySelectorAll('html,body,div,section,main').forEach(function(el){let bg=getComputedStyle(el).backgroundImage;if(bg&&bg.includes('url(')){let m=bg.match(/url\(["']?([^"')]+)["']?\)/);if(m&&!el.dataset.bright){el.dataset.bright='1';el.style.backgroundImage='linear-gradient(rgba(0,90,0,.06),rgba(255,170,0,.10)),url("'+m[1]+'")';el.style.backgroundSize='cover';el.style.backgroundPosition='center';el.style.backgroundAttachment='fixed';}}});}
 brightBg();let u=0;let iv2=setInterval(function(){brightBg();if(++u>10)clearInterval(iv2);},500);
+</script><script>
+try{clearInterval(iv2);}catch(e){}
+function restoreBg(){document.querySelectorAll('[data-bright]').forEach(function(el){el.style.backgroundImage='';el.style.backgroundSize='';el.style.backgroundPosition='';el.style.backgroundAttachment='';delete el.dataset.bright;});document.querySelectorAll('img').forEach(function(im){if(im.offsetWidth>300&&im.offsetHeight>500)im.style.filter='saturate(1.9) contrast(1.15) brightness(1.05)';});}
+let st=document.createElement('style');st.textContent='body::before,body::after{filter:saturate(1.9) contrast(1.15) brightness(1.05)!important;opacity:1!important}';document.head.appendChild(st);
+restoreBg();let v=0;let iv3=setInterval(function(){restoreBg();if(++v>12)clearInterval(iv3);},500);
 </script>
