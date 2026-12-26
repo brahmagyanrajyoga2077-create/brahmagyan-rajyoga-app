@@ -112,4 +112,10 @@ let ee=document.getElementById('installBtn');
 function flowSlogan(){ee.innerHTML='<span style="font-size:14px">तन, मन, धनको रूपान्तरण</span><br><span style="font-size:17px">ब्रह्मज्ञान जागरण अभियान</span><br><span style="font-size:15px">निज-आनन्दो: विजयेते 🙏</span>';ee.onclick=null;ee.style.cssText='display:block;position:static;width:86%;margin:14px auto 26px;padding:8px 4px;line-height:1.45;text-align:center;background:linear-gradient(#0E7A2E,#074D1B);color:#FFD700;font-weight:bold;border:2px solid #FFD700;border-radius:18px;box-shadow:0 4px 14px rgba(0,0,0,.35);';}
 if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)flowSlogan();
 addEventListener('appinstalled',flowSlogan);
+</script><script>
+document.querySelectorAll('p,div,span,h1,h2,h3').forEach(function(el){if(el.children.length===0&&el.textContent.trim().startsWith('निज-आनन्दो विजयते'))el.style.display='none';});
+let ff=document.getElementById('installBtn');
+function finalPretty(){ff.innerHTML='<span style="font-size:13px;letter-spacing:3px">✦ ॐ ✦</span><br><span style="font-size:14px">तन, मन, धनको रूपान्तरण</span><br><span style="font-size:18px">ब्रह्मज्ञान जागरण अभियान</span><br><span style="font-size:15px">निज-आनन्दो: विजयेते 🙏</span>';ff.onclick=null;ff.style.cssText='display:block;position:static;width:86%;margin:14px auto 26px;padding:10px 4px;line-height:1.5;text-align:center;background:linear-gradient(#0E7A2E,#074D1B);color:#FFD700;font-weight:bold;border:2px solid #FFD700;border-radius:18px;box-shadow:0 4px 14px rgba(0,0,0,.35);';}
+if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)finalPretty();
+addEventListener('appinstalled',finalPretty);
 </script>
