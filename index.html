@@ -82,4 +82,9 @@ setTimeout(()=>{b.textContent='माथि दायाँको … थिच�
 else{alert('माथि दायाँको ⋮ थिचेर Install app थिच्नुस्');}
 };
 </script>
-</html>
+</html><script>
+let bb=document.getElementById('installBtn');
+function slogan(t){bb.textContent=t;bb.onclick=null;bb.style.background='#B8860B';}
+if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)slogan('ॐ जय परब्रह्म! निज-आनन्दो विजयते 🙏');
+addEventListener('appinstalled',()=>slogan('✓ Install भयो! फोनको पर्दाबाट App खोल्नुस् 🙏'));
+</script>
