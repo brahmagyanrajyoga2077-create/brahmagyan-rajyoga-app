@@ -55,6 +55,15 @@ h1{color:#8B0000;font-size:40px;margin:5px 0;text-shadow:0 2px 0 white,0 4px 10p
 </div>
 <div class="footer">निज-आनन्दो विजयते 🙏</div>
 <div class="footer">निज-आनन्दो विजयते 🙏</div>
-</div>
+</div><button id="installBtn" class="btn" style="font-size:22px">📲 App Install गर्नुस्</button>
+<script>
+let deferredPrompt;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;});
+document.getElementById('installBtn').onclick=async()=>{
+if(deferredPrompt){deferredPrompt.prompt();await deferredPrompt.userChoice;deferredPrompt=null;}
+else{alert('माथि दायाँको तीन थोप्ला ⋮ थिचेर Install app थिच्नुस् 🙏');}
+};
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js');}
+</script>
 </body>
 </html>
