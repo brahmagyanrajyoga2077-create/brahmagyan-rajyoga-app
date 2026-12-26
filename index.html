@@ -149,3 +149,7 @@ document.head.appendChild(st3);
 function setBg(u){let s=document.createElement('style');s.textContent="body{background-image:linear-gradient(rgba(255,255,255,.08),rgba(255,255,255,.08)),url('"+u+"')!important;background-size:cover!important;background-position:center!important;background-attachment:fixed!important}.wrap{background:rgba(255,255,255,.12)!important}h1{text-shadow:0 0 12px #fff,0 0 12px #fff,0 2px 3px #fff}";document.head.appendChild(s);}
 let im=new Image();im.onload=function(){setBg('Messenger_creation_1729821381919821.jpeg')};im.onerror=function(){setBg('https://brahmagyanrajyoga2077-create.github.io/Messenger_creation_1729821381919821.jpeg')};im.src='Messenger_creation_1729821381919821.jpeg';
 </script>
+<script>
+function makeClear(){document.querySelectorAll('div,section,article,li').forEach(function(e){let b=getComputedStyle(e).backgroundColor;if(b==='rgb(255, 255, 255)'||b==='rgba(255, 255, 255, 1)'){e.style.setProperty('background','rgba(255,255,255,.55)','important');e.style.setProperty('backdrop-filter','blur(3px)','important');}});}
+makeClear();let cv=0;let ivc=setInterval(function(){makeClear();cv++;if(cv>20)clearInterval(ivc);},500);
+</script>
