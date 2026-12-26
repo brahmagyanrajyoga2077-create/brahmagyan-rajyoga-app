@@ -97,4 +97,9 @@ let cc=document.getElementById('installBtn');
 function finalSlogan(){cc.innerHTML='तन, मन, धनको रूपान्तरण<br>ब्रह्मज्ञान जागरण अभियान<br>निज-आनन्दो विजयते 🙏';cc.onclick=null;cc.style.background='#0B5D1E';cc.style.color='#FFD700';cc.style.fontWeight='bold';}
 if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)finalSlogan();
 addEventListener('appinstalled',finalSlogan);
+</script><script>
+let dd=document.getElementById('installBtn');
+function prettySlogan(){dd.innerHTML='<span style="font-size:14px">तन, मन, धनको रूपान्तरण</span><br><span style="font-size:17px">ब्रह्मज्ञान जागरण अभियान</span><br><span style="font-size:15px">निज-आनन्दो: विजयेते 🙏</span>';dd.onclick=null;dd.style.cssText='position:fixed;left:7%;width:86%;bottom:10px;z-index:9999;padding:8px 4px;line-height:1.45;text-align:center;background:linear-gradient(#0E7A2E,#074D1B);color:#FFD700;font-weight:bold;border:2px solid #FFD700;border-radius:18px;box-shadow:0 4px 14px rgba(0,0,0,.45);';}
+if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)prettySlogan();
+addEventListener('appinstalled',prettySlogan);
 </script>
