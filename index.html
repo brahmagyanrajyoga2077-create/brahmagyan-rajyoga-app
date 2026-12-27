@@ -273,3 +273,11 @@ m.innerHTML=m.innerHTML.replace(
 );
 })();
 </script>
+<script>
+(function(){
+if(!localStorage.getItem("bgrCounted")){
+fetch("https://api.counterapi.dev/v1/brahmagyanrajyoga2077/app/up")
+.then(function(){localStorage.setItem("bgrCounted","1");});
+}
+})();
+</script>
