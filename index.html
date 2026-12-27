@@ -191,3 +191,15 @@ var logo=img?'<br><img src="'+img.src+'" style="width:180px;height:180px;border-
 document.getElementById("tapasyaMsg").innerHTML="卐 स्व:चालित सन्देश 卐<br>प्रणाम \"ब्रह्मज्ञान राजयोग\" यहाँलाई हार्दिक स्वागत गर्दछ।<br>२०८३ श्रावण १३ गते गुरु पूर्णिमाको प्रारम्भ समय राति १२:०९ बजेदेखि गुफा भित्रको ९९९ दिने कठोर-मौन भू-तपस्यामा श्री सत्गुरूदेव ध्यानस्त हुनुहुन्छ।<br>आज तपस्याको "+ne(day)+" औं दिन पूर्ण हुँदै रहेको साथै "+ne(left)+" दिन बाँकी रहेको जानकारी गराउँदछौं।"+logo;
 })();
 </script>
+<script>
+(function(){
+var start=new Date(2026,6,30);
+var now=new Date();now.setHours(0,0,0,0);
+var day=Math.floor((now-start)/86400000)+1;
+var left=999-day;
+function ne(n){return String(n).replace(/[0-9]/g,function(d){return "०१२३४५६७८९"[d];});}
+var img=document.querySelector("img");
+var logo=img?'<br><img src="'+img.src+'" style="width:180px;height:180px;border-radius:50%;margin-top:15px">':"";
+document.getElementById("tapasyaMsg").innerHTML='卐 स्व:चालित संदेश 卐<br>प्रणाम "ब्रह्मज्ञान राजयोग" यहाँ लाई हार्दिक स्वागत गर्दछ। २०८३ श्रावण १३ गते राति १२:०९ बजेदेखि गुफा भित्रको ९९९ दिने कठोर-मौन भू-तपस्यामा श्री सत्गुरूदेव ध्यानस्त हुनु हुन्छ, आज तपस्याको '+ne(day)+' औं दिन पूर्ण हुँदै रहेको साथै '+ne(left)+' दिन बाँकी रहेको छ, तसर्थ हामी तत् पश्चात भेटिने छौं। हजुरलाई पर्न गएको अ-सहजताको लागि क्षमा प्रार्थी छौ। थप जानकारीका लागि☎️ 98 63604300 मा सम्पर्क गर्न सक्नुहुनेछ। 🌲ब्रह्मज्ञान राजयोग,भक्तपुर एवं ठेउवाटार ४, गोरखा, नेपाल🙏 प्रणाम 🥀 ब्रह्मात्मन🙏❤️ जय परब्रह्म🌹🧘 निज-आनन्दो: विजयतेः🧘卐<br><a href="https://www.facebook.com/share/18c5hDYBZP/">https://www.facebook.com/share/18c5hDYBZP/</a><br>#BrahmagyanRajyoga #999DaysTapasya #GorkhaNepal'+logo;
+})();
+ </script>
