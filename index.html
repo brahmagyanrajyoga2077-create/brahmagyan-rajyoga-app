@@ -178,3 +178,16 @@ clear6();let c6=0;let ivc6=setInterval(function(){clear6();c6++;if(c6>30)clearIn
 function clear7(){document.querySelectorAll('div,section,article,li').forEach(function(e){let m=getComputedStyle(e).backgroundColor.match(/[\d.]+/g);if(m&&+m[0]>240&&+m[1]>240&&+m[2]>240&&m[3]!==undefined&&+m[3]>.2){e.style.setProperty('background-color','rgba(255,255,255,.22)','important');e.style.setProperty('text-shadow','0 0 6px #fff,0 0 6px #fff','important');}});}
 clear7();let c7=0;let ivc7=setInterval(function(){clear7();c7++;if(c7>60)clearInterval(ivc7);},500);
 </script>
+<div id="tapasyaMsg" style="background:#fff8e1;color:#4a1020;margin:20px;padding:20px;border-radius:15px;text-align:center;font-size:18px;line-height:1.7"></div>
+<script>
+(function(){
+var start=new Date(2026,6,30);
+var now=new Date();now.setHours(0,0,0,0);
+var day=Math.floor((now-start)/86400000)+1;
+var left=999-day;
+function ne(n){return String(n).replace(/[0-9]/g,function(d){return "०१२३४५६७८९"[d];});}
+var img=document.querySelector("img");
+var logo=img?'<br><img src="'+img.src+'" style="width:180px;height:180px;border-radius:50%;margin-top:15px">':"";
+document.getElementById("tapasyaMsg").innerHTML="卐 स्व:चालित सन्देश 卐<br>प्रणाम \"ब्रह्मज्ञान राजयोग\" यहाँलाई हार्दिक स्वागत गर्दछ।<br>२०८३ श्रावण १३ गते गुरु पूर्णिमाको प्रारम्भ समय राति १२:०९ बजेदेखि गुफा भित्रको ९९९ दिने कठोर-मौन भू-तपस्यामा श्री सत्गुरूदेव ध्यानस्त हुनुहुन्छ।<br>आज तपस्याको "+ne(day)+" औं दिन पूर्ण हुँदै रहेको साथै "+ne(left)+" दिन बाँकी रहेको जानकारी गराउँदछौं।"+logo;
+})();
+</script>
