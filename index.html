@@ -237,3 +237,12 @@ text-shadow:1px 1px 3px #003366,0 0 6px rgba(0,51,102,0.8);
 }
 #tapasyaMsg a{color:#ffff99}
 </style>
+<script>
+(function(){
+var m=document.getElementById("tapasyaMsg");
+m.innerHTML=m.innerHTML
+.replace('卐 स्व:चालित संदेश 卐<br>','<div style="text-align:center;font-size:22px;font-weight:bold">卐 स्व:चालित संदेश 卐</div>')
+.replace('98 63604300','<span style="white-space:nowrap">98 63604300</span>')
+.replace('नेपाल🙏 प्रणाम','नेपाल<br>🙏 प्रणाम');
+})();
+</script>
